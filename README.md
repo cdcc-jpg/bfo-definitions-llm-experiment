@@ -162,6 +162,17 @@ A few execution differences between the saved local and frontier logs are also w
 
 Readers are actively encouraged to rerun `scripts/run_llm_eval.py` against their own models, prompt templates, and temperature settings, or swap in their own domain triads to see where their models start tripping over casual prose.
 
+## Companion Article & Author
+
+Read the full walkthrough and discussion of this experiment on the Leurn Ltd website: **[Where Definitions Lead AI Astray](https://www.leurn.co/post/where-definitions-lead-ai-astray)**.
+
+Built and maintained by **Clément Dhollande** (Clement Dhollande), Founder, Principal Ontologist & Knowledge Engineer at **[Leurn Ltd](https://www.leurn.co)** (Kingston upon Hull, United Kingdom; Companies House `#17063690`; Chartered Linguist, CIOL `#59328`).
+
+- **Commercial Ontology & Knowledge Engineering Services (UK & International):** [leurn.co/knowledge-engineering](https://www.leurn.co/knowledge-engineering)
+- **Visual OWL 2 & BFO 2020 Desktop Studio:** [Leurn Ontology Workbench](https://www.leurn.co/ontology-workbench)
+- **Capability Statement (PDF):** [Leurn Ltd UK Practitioner Profile](https://www.leurn.co/_files/ugd/c685bf_b88601605b094f4991c927b42446a140.pdf)
+- **Contact:** `clement.dhollande@leurn.co`
+
 ## License
 
 Released under the [MIT License](LICENSE).
