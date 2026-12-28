@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this experiment, ontology variants, or evaluation scripts, please cite this repository using the metadata below."
+type: software
+title: "Where Definitions Lead AI Astray: BFO 2020 Definitions and OWL 2 RL vs. LLM Ablation Experiment"
+abstract: "Reproducible diagnostic ablation comparing BFO 2020 and IAO Aristotelian genus-differentia definitions, casual prose definitions, and OWL 2 RL axioms across a symbolic reasoner, local MLX models, and a frontier reasoning model."
+version: "1.0.0"
+date-released: "2026-12-28"
+license: "MIT"
+url: "https://www.leurn.co/post/where-definitions-lead-ai-astray"
+repository-code: "https://github.com/cdcc-jpg/bfo-definitions-llm-experiment"
+authors:
+  - family-names: "Dhollande"
+    given-names: "Clément"
+    affiliation: "Leurn Ltd"
+keywords:
+  - "BFO 2020"
+  - "ISO/IEC 21838-2"
+  - "OWL 2 RL"
+  - "SPARQL"
+  - "Aristotelian Definitions"
+  - "Ontology Engineering"
+  - "LLM Evaluation"
+  - "Neuro-Symbolic AI"
+  - "IAO"
+  - "Knowledge Representation"
